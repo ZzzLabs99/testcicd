@@ -1,5 +1,4 @@
-![(https://github.com/ZzzLabs99/testcicd/actions/workflows/tests.yml/badge.svg)]
-
+![Testy](https://github.com/ZzzLabs99/testcicd/actions/workflows/tests.yml/badge.svg)
 
 
 # CI/CD dla testów w Pythonie 
