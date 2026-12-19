@@ -1,7 +1,5 @@
-# CI/CD dla testów w Pythonie – demo
+# CI/CD dla testów w Pythonie 
 
-Mały projekt do pokazania GitHub Actions: testy w pipeline, cache zależności,
-matrix build, równoległość, quality gates i publikacja raportów.
 
 - `kalkulator.py` – kod
 - `tests/` – testy (pytest)
